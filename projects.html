@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Egor Gulin</title><meta name="description" content="Personal portfolio of Egor Gulin, master's student in Applied Mathematics and Computer Science.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css"></head>
+<body><header><div class="wrap nav"><a class="brand" href="index.html">Egor Gulin<span>.</span></a><button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button><nav><a class="" href="index.html">Home</a><a class="" href="about.html">About Me</a><a class="" href="education.html">Education</a><a class="active" href="projects.html">Projects</a><a class="" href="contacts.html">Contacts</a></nav></div></header>
+<main>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Selected work</div><h1>Projects</h1><p>A selection of academic, technical and personal projects. The examples below are starter descriptions — replace them with your own work.</p></div></section>
+<section class="section"><div class="wrap"><div class="grid">
+  <article class="card project-card"><span class="tag">Distributed Systems</span><h3>Quanthink Wolfram</h3><p>A collaborative knowledge base and computational engine developed in a small team. Inspired by WolframAlpha, this question-answering platform provides access to structured data and computational algorithms for solving diverse analytical problems.</p></article>
+  <article class="card project-card"><span class="tag">Data analysis</span><h3>Statistical analysis of multivariate time series</h3><p>An academic project involving simulation and analysis of multivariate time series, including numerical characteristics and correlation structure.</p></article>
+  <article class="card project-card"><span class="tag">Artificial intelligence</span><h3>Image, text and audio embeddings</h3><p>An exploration of vector representations for different data types and methods for visual and quantitative evaluation of embedding spaces.</p></article>
+</div></div></section>
+</main><footer><div class="wrap footer-inner"><span>© <span id="year"></span> Egor Gulin. All rights reserved.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>

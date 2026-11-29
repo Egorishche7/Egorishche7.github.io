@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Me | Egor Gulin</title><meta name="description" content="Personal portfolio of Egor Gulin, master's student in Applied Mathematics and Computer Science.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css"></head>
+<body><header><div class="wrap nav"><a class="brand" href="index.html">Egor Gulin<span>.</span></a><button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button><nav><a class="" href="index.html">Home</a><a class="active" href="about.html">About Me</a><a class="" href="education.html">Education</a><a class="" href="projects.html">Projects</a><a class="" href="contacts.html">Contacts</a></nav></div></header>
+<main>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">A little introduction</div><h1>About me</h1><p>A brief overview of my background, interests and the things I enjoy learning and working on.</p></div></section>
+<section class="section"><div class="wrap two-col">
+  <div><div class="eyebrow">Who I am</div><h2>Curiosity meets analytical thinking.</h2>
+  <p>My academic interests lie at the intersection of applied mathematics, computer science and information technologies. I enjoy understanding how things work, solving structured problems and applying theoretical ideas to practical tasks.</p>
+  <p>During my studies, I have worked with data analysis, statistical methods, machine learning and software development. I am continuously expanding my knowledge and looking for opportunities to apply it.</p>
+  </div>
+  <img src="about.webp" alt="My photo" style="width: 100%; aspect-ratio: 6/5; object-fit: cover; border-radius: 16px;">
+</div></section>
+<section class="section soft"><div class="wrap"><div class="eyebrow">Skills & interests</div><h2>Areas I am developing</h2><div class="grid" style="margin-top:28px">
+  <article class="card"><h3>Programming</h3><p>Python, Java, C++, SQL</p></article>
+  <article class="card"><h3>Data & analytics</h3><p>NumPy, pandas, scikit-learn, statistics</p></article>
+  <article class="card"><h3>Other interests</h3><p>Algorithms, AI, web technologies, research</p></article>
+</div></div></section>
+</main><footer><div class="wrap footer-inner"><span>© <span id="year"></span> Egor Gulin. All rights reserved.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
